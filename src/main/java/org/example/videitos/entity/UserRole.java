@@ -3,9 +3,11 @@ package org.example.videitos.entity;
 import org.example.videitos.entity.keys.UserRoleId;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
 @Entity
 @Table(name="user_roles")
+@Data
 public class UserRole {
 
     @EmbeddedId
